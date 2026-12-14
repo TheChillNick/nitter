@@ -1,0 +1,18 @@
+{
+  "id": 29,
+  "name": "nitter",
+  "visibility": "public",
+  "archived": false,
+  "title": "Nitter",
+  "category": "Media",
+  "colors": [
+    "#20213a",
+    "#fa5a23",
+    "#ffbf5b",
+    "#fff4d5"
+  ],
+  "en": "A privacy-focused reader for social media posts.",
+  "cs": "Čtečka příspěvků ze sociálních sítí s důrazem na soukromí.",
+  "alt_en": "An orange fox in round glasses reads a newspaper that ripples in its paws. Birds fly over the forest behind it.",
+  "alt_cs": "Rezavá liška v kulatých brýlích čte noviny, které se jí v tlapkách vlní. V pozadí nad lesem poletují ptáci."
+}
