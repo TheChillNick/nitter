@@ -7,6 +7,14 @@ A free and open source alternative Twitter front-end focused on privacy and
 performance. \
 Inspired by the [Invidious](https://github.com/iv-org/invidious) project.
 
+<!-- project-media:start -->
+<p align="center">
+  <a href="assets/media/poster.png"><img src="assets/media/preview.webp" width="640" alt="An orange fox in round glasses reads a newspaper that ripples in its paws. Birds fly over the forest behind it."></a>
+  <br>
+  <a href="assets/media/loop.mp4">Watch the 6-second loop</a> &nbsp;·&nbsp; <a href="assets/media/fluid.svg">Animated background (SVG)</a> &nbsp;·&nbsp; <a href="assets/media">All media</a>
+</p>
+<!-- project-media:end -->
+
 ## Donations
 
 **Liberapay**: https://liberapay.com/zedeus<br>
